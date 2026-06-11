@@ -1,0 +1,20 @@
+{
+  "name": "georee-ai",
+  "version": "2.0.0",
+  "description": "GeoREE AI — Phase 2 with real ML backend",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.12.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^7.0.0"
+  }
+}
